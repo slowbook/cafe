@@ -6,7 +6,7 @@ Building Café Aurora in three phases ordered by visitor priority: atmosphere fi
 
 ## Phases
 
-- [ ] **Phase 1: Foundation & Atmosphere** — Scaffold the project, establish the design system, and build the first-impression sections (Navbar, Hero, Coffee Story, FadeIn motion system).
+- [x] **Phase 1: Foundation & Atmosphere** — Scaffold the project, establish the design system, and build the first-impression sections (Navbar, Hero, Coffee Story, FadeIn motion system).
 - [ ] **Phase 2: Discovery & Conversion** — Build the sections that move visitors from atmosphere to action (Menu Preview, Featured Items, Testimonials).
 - [ ] **Phase 3: Utility & Completion** — Build all remaining sections (Gallery, Visit Us, Special Events, Contact, Footer) and hit Lighthouse 90+.
 
@@ -63,6 +63,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Atmosphere | 0/1 | Not started | - |
+| 1. Foundation & Atmosphere | 1/1 | ✅ Complete | 2026-02-27 |
 | 2. Discovery & Conversion | 0/1 | Not started | - |
 | 3. Utility & Completion | 0/1 | Not started | - |

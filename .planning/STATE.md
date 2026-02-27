@@ -5,12 +5,12 @@
 See: .planning/PROJECT.md (initialized 2026-02-27)
 
 **Core value:** Show the atmosphere and craft of Café Aurora before anything else — then guide visitors to the menu and reservation.
-**Current focus:** Phase 1
+**Current focus:** Phase 2
 
 ## Session Info
 
-**Status:** initialized
-**Paused at:** New project initialized via `/gsd:new-project --auto`. Ready for Phase 1.
+**Status:** Phase 1 complete
+**Paused at:** Phase 1 verified. Navbar, Hero, CoffeeStory, FadeIn motion system all live at localhost:5173.
 
 ## Blockers
 
